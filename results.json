@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Belarus",
+    "capital": "Minsk",
+    "area": 207600.0,
+    "population": 9109280,
+    "currency": "Belarusian ruble",
+    "flag_png": "https://flagcdn.com/w320/by.png",
+    "density": 43.88
+  },
+  {
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "area": 603550.0,
+    "population": 32862000,
+    "currency": "Ukrainian hryvnia",
+    "flag_png": "https://flagcdn.com/w320/ua.png",
+    "density": 54.45
+  },
+  {
+    "name": "Poland",
+    "capital": "Warsaw",
+    "area": 312679.0,
+    "population": 37392000,
+    "currency": "Polish złoty",
+    "flag_png": "https://flagcdn.com/w320/pl.png",
+    "density": 119.59
+  },
+  {
+    "name": "Norway",
+    "capital": "Oslo",
+    "area": 386224.0,
+    "population": 5606944,
+    "currency": "Norwegian krone",
+    "flag_png": "https://flagcdn.com/w320/no.png",
+    "density": 14.52
+  },
+  {
+    "name": "United Kingdom",
+    "capital": "London",
+    "area": 244376.0,
+    "population": 69281437,
+    "currency": "British pound",
+    "flag_png": "https://flagcdn.com/w320/gb.png",
+    "density": 283.5
+  },
+  {
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "area": 450295.0,
+    "population": 10605098,
+    "currency": "Swedish krona",
+    "flag_png": "https://flagcdn.com/w320/se.png",
+    "density": 23.55
+  },
+  {
+    "name": "Russia",
+    "capital": "Moscow",
+    "area": 17098246.0,
+    "population": 146028325,
+    "currency": "Russian ruble",
+    "flag_png": "https://flagcdn.com/w320/ru.png",
+    "density": 8.54
+  },
+  {
+    "name": "Romania",
+    "capital": "Bucharest",
+    "area": 238391.0,
+    "population": 19036031,
+    "currency": "Romanian leu",
+    "flag_png": "https://flagcdn.com/w320/ro.png",
+    "density": 79.85
+  }
+]
